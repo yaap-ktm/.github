@@ -7,6 +7,7 @@ Unofficial **YAAP 17 (`seventeen`, Android 17 + GApps)** device bringup for **On
 | Repository | Branch | Description |
 | :--- | :--- | :--- |
 | [`yaap_ktm_manifest`](https://github.com/yaap-ktm/yaap_ktm_manifest) | `seventeen` | Verified `ktm.xml` local manifest, `bakasu.config`, build & verification scripts |
+| [`vendor_yaap`](https://github.com/yaap-ktm/vendor_yaap) | `seventeen` | De-LineageOS YAAP vendor config (AOSP Camera2, no `ro.modversion` / `org.lineageos.*` apps) |
 | [`device_oneplus_ktm`](https://github.com/yaap-ktm/device_oneplus_ktm) | `seventeen` | OnePlus Ace 6 (`ktm`) device tree adapted for YAAP 17 |
 | [`device_oneplus_sm8750-common`](https://github.com/yaap-ktm/device_oneplus_sm8750-common) | `seventeen` | SM8750 (`sun`) common device tree adapted for YAAP 17 |
 | [`hardware_oplus`](https://github.com/yaap-ktm/hardware_oplus) | `seventeen` | OnePlus hardware HALs & SEPolicy adapted for YAAP 17 |
